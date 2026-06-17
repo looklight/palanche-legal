@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>Privacy Policy — Palanche · Money App</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --fg: #e8eaed;
+        --muted: #9aa0a6;
+        --accent: #6ea8fe;
+        --border: #2a2e35;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 17px;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    h1 { font-size: 28px; margin: 0; letter-spacing: -0.02em; }
+    h2 {
+      font-size: 19px;
+      margin: 32px 0 8px;
+      letter-spacing: -0.01em;
+    }
+    .updated { color: var(--muted); font-size: 14px; margin: 4px 0 0; }
+    p { margin: 0 0 8px; }
+    a { color: var(--accent); }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      font-size: 14px;
+    }
+    .lang-switch button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      cursor: pointer;
+      font: inherit;
+    }
+    .lang-switch button[aria-pressed="true"] {
+      background: var(--accent);
+      color: #fff;
+    }
+    section[data-lang] { display: none; }
+    section[data-lang].active { display: block; }
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Privacy Policy</h1>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-set="it" aria-pressed="true">Italiano</button>
+        <button type="button" data-set="en" aria-pressed="false">English</button>
+      </div>
+    </header>
+
+    <!-- ITALIANO -->
+    <section data-lang="it" class="active">
+      <p class="updated">Ultimo aggiornamento: 11 maggio 2026</p>
+
+      <h2>Introduzione</h2>
+      <p>Palanche - Money App è un'app per la gestione e la visualizzazione delle finanze personali. Funziona completamente offline o, in modo opzionale, con sync cloud per accedere ai dati su più dispositivi. Alcune funzionalità avanzate sono disponibili tramite abbonamento facoltativo.</p>
+
+      <h2>Dati e sync</h2>
+      <p>I dati sono salvati localmente sul dispositivo. Con sync attivato, vengono archiviati su server in Europa sulla base dell'esecuzione del servizio richiesto (art. 6.1.b GDPR) e conservati per la durata dell'abbonamento attivo o fino alla cancellazione dell'account.</p>
+
+      <h2>Dove vivono i tuoi dati</h2>
+      <p>Tutti i dati sono salvati nella memoria locale del dispositivo. Se attivi il sync cloud, una copia viene sincronizzata su database PostgreSQL (Neon) ospitato in Europa (Frankfurt, Germania), ai sensi del Regolamento UE 2016/679 (GDPR).</p>
+
+      <h2>Servizi di terze parti</h2>
+      <p>Con sync attivo, l'app usa: un servizio esterno per il login (Clerk, con sede negli USA, tramite Clausole Contrattuali Standard) e un database cloud in Europa (Neon, Frankfurt). Per l'eventuale abbonamento premium usiamo RevenueCat, che riceve l'identificativo del tuo account per gestire la sottoscrizione. Per il monitoraggio degli errori usiamo Sentry, che può ricevere stack trace e informazioni di stato (mai dati finanziari). Nessun dato viene venduto o condiviso con terzi per scopi commerciali.</p>
+
+      <h2>Sicurezza dei dati</h2>
+      <p>I dati locali sono protetti dalle funzionalità di sicurezza del dispositivo. I dati cloud sono cifrati in transito (TLS) e a riposo. Eliminando l'account dalle impostazioni, tutti i dati cloud vengono rimossi definitivamente.</p>
+
+      <h2>Diritti dell'utente</h2>
+      <p>Qualora tu abbia creato un account, puoi accedere e modificare i tuoi dati direttamente dall'app. Dalle Impostazioni → Sync online → "Cancella i miei dati" puoi scegliere tra due azioni: azzerare tutti i dati mantenendo l'account, oppure eliminare account e dati in modo permanente (art. 17 GDPR). In entrambi i casi i campi sensibili (importi, descrizioni, nomi categoria) vengono cancellati immediatamente; le righe residue, necessarie per propagare la cancellazione agli altri dispositivi, vengono rimosse fisicamente entro 30 giorni. Hai il diritto di proporre reclamo al Garante per la protezione dei dati personali (garanteprivacy.it).</p>
+
+      <h2>Modifiche a questa policy</h2>
+      <p>Eventuali modifiche a questa policy saranno comunicate tramite aggiornamento dell'app.</p>
+
+      <h2>Contatti</h2>
+      <p>Per domande sulla privacy puoi contattarci all'indirizzo email indicato nella pagina dell'app sullo store.</p>
+    </section>
+
+    <!-- ENGLISH -->
+    <section data-lang="en">
+      <p class="updated">Last updated: May 11, 2026</p>
+
+      <h2>Introduction</h2>
+      <p>Palanche - Money App is an app for managing and visualizing personal finances. It works fully offline or, optionally, with cloud sync to access your data across devices. Some advanced features are available through an optional subscription.</p>
+
+      <h2>Data &amp; sync</h2>
+      <p>Data is saved locally on your device. With sync enabled, it is stored on servers in Europe on the basis of the performance of the requested service (Art. 6.1.b GDPR) and retained for the duration of the active subscription or until account deletion.</p>
+
+      <h2>Where your data lives</h2>
+      <p>All data is saved in your device's local storage. If you enable cloud sync, a copy is synchronized to a PostgreSQL database (Neon) hosted in Europe (Frankfurt, Germany), under EU Regulation 2016/679 (GDPR).</p>
+
+      <h2>Third-party services</h2>
+      <p>When sync is active, the app uses: an external login service (Clerk, based in the US, under Standard Contractual Clauses) and a cloud database in Europe (Neon, Frankfurt). For optional premium subscriptions we use RevenueCat, which receives your account identifier to manage the subscription. For error monitoring we use Sentry, which may receive stack traces and state information (never financial data). No data is sold or shared with third parties for commercial purposes.</p>
+
+      <h2>Data security</h2>
+      <p>Local data is protected by your device's built-in security features. Cloud data is encrypted in transit (TLS) and at rest. Deleting your account from settings permanently removes all cloud data.</p>
+
+      <h2>User rights</h2>
+      <p>If you have created an account, you can access and edit your data directly in the app. From Settings → Online sync → "Delete my data" you can choose between two actions: reset all data while keeping your account, or delete your account and data permanently (Art. 17 GDPR). In both cases sensitive fields (amounts, descriptions, category names) are erased immediately; remaining rows, needed to propagate the deletion to your other devices, are physically removed within 30 days. You also have the right to lodge a complaint with the Italian Data Protection Authority (garanteprivacy.it).</p>
+
+      <h2>Changes to this policy</h2>
+      <p>Any changes to this policy will be communicated through app updates.</p>
+
+      <h2>Contact</h2>
+      <p>For privacy questions, you can contact us at the email address shown on the app's store page.</p>
+    </section>
+
+    <footer>
+      Palanche · Money App
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.lang-switch button');
+      var sections = document.querySelectorAll('section[data-lang]');
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        sections.forEach(function (s) {
+          s.classList.toggle('active', s.getAttribute('data-lang') === lang);
+        });
+        buttons.forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === lang));
+        });
+      }
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-set')); });
+      });
+      // Default to the browser language if it's English, otherwise Italian.
+      if ((navigator.language || '').toLowerCase().indexOf('en') === 0) setLang('en');
+    })();
+  </script>
+</body>
+</html>
