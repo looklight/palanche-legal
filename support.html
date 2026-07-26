@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>Assistenza — Palanche · Money App</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --fg: #e8eaed;
+        --muted: #9aa0a6;
+        --accent: #6ea8fe;
+        --border: #2a2e35;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 17px;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    h1 { font-size: 28px; margin: 0; letter-spacing: -0.02em; }
+    h2 {
+      font-size: 19px;
+      margin: 32px 0 8px;
+      letter-spacing: -0.01em;
+    }
+    h3 {
+      font-size: 17px;
+      margin: 20px 0 4px;
+      letter-spacing: -0.01em;
+    }
+    .updated { color: var(--muted); font-size: 14px; margin: 4px 0 0; }
+    p { margin: 0 0 8px; }
+    a { color: var(--accent); }
+    .contact {
+      margin: 20px 0 8px;
+      padding: 16px 18px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .contact p:last-child { margin-bottom: 0; }
+    .contact .email {
+      font-size: 19px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      font-size: 14px;
+    }
+    .lang-switch button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      cursor: pointer;
+      font: inherit;
+    }
+    .lang-switch button[aria-pressed="true"] {
+      background: var(--accent);
+      color: #fff;
+    }
+    section[data-lang] { display: none; }
+    section[data-lang].active { display: block; }
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Assistenza</h1>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-set="it" aria-pressed="true">Italiano</button>
+        <button type="button" data-set="en" aria-pressed="false">English</button>
+      </div>
+    </header>
+
+    <!-- ITALIANO -->
+    <section data-lang="it" class="active">
+      <p class="updated">Ultimo aggiornamento: 26 luglio 2026</p>
+
+      <p>Palanche è un'app per gestire e visualizzare le finanze personali. Se qualcosa non funziona, se hai un dubbio o se vuoi proporre un'idea, scrivimi: rispondo a tutti.</p>
+
+      <div class="contact">
+        <p class="email"><a href="mailto:info@martadimuro.com">info@martadimuro.com</a></p>
+        <p>Di solito rispondo entro 2-3 giorni lavorativi.</p>
+      </div>
+
+      <p>Per segnalare un problema, se puoi includi: modello di dispositivo, versione del sistema, versione dell'app e uno screenshot. La versione la trovi toccando l'icona ⓘ in fondo alla schermata Impostazioni. Con questi dettagli il problema si risolve molto più in fretta.</p>
+
+      <h2>Domande frequenti</h2>
+
+      <h3>Serve un account per usare l'app?</h3>
+      <p>No. Palanche funziona completamente offline e senza registrazione. I dati restano sul tuo dispositivo. L'account serve solo se vuoi attivare il sync cloud.</p>
+
+      <h3>Cosa include l'abbonamento premium?</h3>
+      <p>Solo la sincronizzazione cloud fra più dispositivi e l'accesso alla dashboard web. Tutte le analisi — flusso del denaro, patrimonio, budget, proiezioni, trend — restano gratuite e senza limitazioni.</p>
+
+      <h3>Ho cambiato dispositivo: come recupero l'abbonamento?</h3>
+      <p>Apri Impostazioni → Profilo e, nella schermata dell'abbonamento, tocca "Ripristina acquisti", assicurandoti di aver effettuato l'accesso con lo stesso account usato per l'acquisto. Se l'abbonamento non ricompare, scrivimi indicando la mail dell'account.</p>
+
+      <h3>Come cancello i miei dati?</h3>
+      <p>Da Impostazioni → Profilo → "Cancella i miei dati" puoi scegliere se azzerare i dati mantenendo l'account, oppure eliminare account e dati in modo permanente. Per cancellare solo i dati sul dispositivo, senza toccare l'account, usa Impostazioni → Dati → "Elimina tutti i dati". I dettagli sono nella <a href="privacy-policy.html">Privacy Policy</a>.</p>
+
+      <h3>Il logout cancella i dati sul telefono?</h3>
+      <p>No. Uscire dall'account interrompe solo la sincronizzazione: i dati sul dispositivo restano al loro posto. La cancellazione avviene solo se la richiedi esplicitamente.</p>
+
+      <h3>Posso importare i dati da un'altra app?</h3>
+      <p>Sì, tramite import da file CSV: Impostazioni → Dati → "Importa dati". Dalla stessa sezione puoi anche esportare i tuoi movimenti in CSV.</p>
+
+      <h3>Posso inserire spese in valuta estera?</h3>
+      <p>Sì, con la modalità viaggio: imposti la valuta di destinazione e l'app converte l'importo al momento dell'inserimento, salvando nella tua valuta principale.</p>
+
+      <h3>Come cambio lingua o valuta?</h3>
+      <p>Entrambe da Impostazioni → Preferenze. La lingua può seguire quella del sistema oppure essere fissata su italiano o inglese. Attenzione: cambiare valuta non converte i movimenti già inseriti, cambia solo il simbolo.</p>
+
+      <h2>Privacy</h2>
+      <p>Palanche non vende i tuoi dati e non mostra pubblicità. Tutti i dettagli sono nella <a href="privacy-policy.html">Privacy Policy</a>.</p>
+    </section>
+
+    <!-- ENGLISH -->
+    <section data-lang="en">
+      <p class="updated">Last updated: July 26, 2026</p>
+
+      <p>Palanche is an app for managing and visualizing personal finances. If something isn't working, if you have a question, or if you'd like to suggest an idea, get in touch — I reply to everyone.</p>
+
+      <div class="contact">
+        <p class="email"><a href="mailto:info@martadimuro.com">info@martadimuro.com</a></p>
+        <p>I usually reply within 2-3 business days.</p>
+      </div>
+
+      <p>When reporting a problem, please include if you can: device model, OS version, app version and a screenshot. You'll find the version by tapping the ⓘ icon at the bottom of the Settings screen. Those details make issues much faster to fix.</p>
+
+      <h2>Frequently asked questions</h2>
+
+      <h3>Do I need an account to use the app?</h3>
+      <p>No. Palanche works fully offline with no sign-up. Your data stays on your device. An account is only needed if you want to enable cloud sync.</p>
+
+      <h3>What does the premium subscription include?</h3>
+      <p>Only cloud sync across devices and access to the web dashboard. Every insight — money flow, net worth, budget, projections, trends — stays free and unrestricted.</p>
+
+      <h3>I switched devices: how do I restore my subscription?</h3>
+      <p>Open Settings → Profile and, on the subscription screen, tap "Restore purchases", making sure you're signed in with the same account used for the purchase. If the subscription doesn't come back, email me with the account address.</p>
+
+      <h3>How do I delete my data?</h3>
+      <p>From Settings → Profile → "Delete my data" you can either reset your data while keeping the account, or delete account and data permanently. To clear only the data on this device, without touching your account, use Settings → Data → "Delete all data". Details are in the <a href="privacy-policy.html">Privacy Policy</a>.</p>
+
+      <h3>Does signing out delete the data on my phone?</h3>
+      <p>No. Signing out only stops synchronization: the data on your device stays where it is. Deletion happens only when you explicitly ask for it.</p>
+
+      <h3>Can I import data from another app?</h3>
+      <p>Yes, through CSV file import: Settings → Data → "Import data". From the same section you can also export your entries to CSV.</p>
+
+      <h3>Can I enter expenses in a foreign currency?</h3>
+      <p>Yes, with travel mode: set the destination currency and the app converts the amount as you enter it, storing it in your main currency.</p>
+
+      <h3>How do I change language or currency?</h3>
+      <p>Both from Settings → Preferences. Language can follow your system setting or be pinned to Italian or English. Note: changing currency does not convert existing entries — only the symbol changes.</p>
+
+      <h2>Privacy</h2>
+      <p>Palanche never sells your data and shows no ads. Full details are in the <a href="privacy-policy.html">Privacy Policy</a>.</p>
+    </section>
+
+    <footer>
+      Palanche · Money App
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.lang-switch button');
+      var sections = document.querySelectorAll('section[data-lang]');
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        sections.forEach(function (s) {
+          s.classList.toggle('active', s.getAttribute('data-lang') === lang);
+        });
+        buttons.forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === lang));
+        });
+      }
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-set')); });
+      });
+      // Default to the browser language if it's English, otherwise Italian.
+      if ((navigator.language || '').toLowerCase().indexOf('en') === 0) setLang('en');
+    })();
+  </script>
+</body>
+</html>
