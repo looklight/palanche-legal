@@ -97,7 +97,7 @@
 
     <!-- ITALIANO -->
     <section data-lang="it" class="active">
-      <p class="updated">Ultimo aggiornamento: 11 maggio 2026</p>
+      <p class="updated">Ultimo aggiornamento: 11 agosto 2026</p>
 
       <h2>Introduzione</h2>
       <p>Palanche - Money App è un'app per la gestione e la visualizzazione delle finanze personali. Funziona completamente offline o, in modo opzionale, con sync cloud per accedere ai dati su più dispositivi. Alcune funzionalità avanzate sono disponibili tramite abbonamento facoltativo.</p>
@@ -106,10 +106,10 @@
       <p>I dati sono salvati localmente sul dispositivo. Con sync attivato, vengono archiviati su server in Europa sulla base dell'esecuzione del servizio richiesto (art. 6.1.b GDPR) e conservati per la durata dell'abbonamento attivo o fino alla cancellazione dell'account.</p>
 
       <h2>Dove vivono i tuoi dati</h2>
-      <p>Tutti i dati sono salvati nella memoria locale del dispositivo. Se attivi il sync cloud, una copia viene sincronizzata su database PostgreSQL (Neon) ospitato in Europa (Frankfurt, Germania), ai sensi del Regolamento UE 2016/679 (GDPR).</p>
+      <p>Tutti i dati sono salvati nella memoria locale del dispositivo. Se attivi il sync cloud, una copia viene sincronizzata su database PostgreSQL (Supabase) ospitato in Europa (Frankfurt, Germania), ai sensi del Regolamento UE 2016/679 (GDPR).</p>
 
       <h2>Servizi di terze parti</h2>
-      <p>Con sync attivo, l'app usa: un servizio esterno per il login (Clerk, con sede negli USA, tramite Clausole Contrattuali Standard) e un database cloud in Europa (Neon, Frankfurt). Per l'eventuale abbonamento premium usiamo RevenueCat, che riceve l'identificativo del tuo account per gestire la sottoscrizione. Per il monitoraggio degli errori usiamo Sentry, che può ricevere stack trace e informazioni di stato (mai dati finanziari). Nessun dato viene venduto o condiviso con terzi per scopi commerciali.</p>
+      <p>Con sync attivo, l'app usa Supabase sia per il login sia per il database cloud, ospitato in Europa (Frankfurt, Germania), e Vercel per l'API di sincronizzazione (regione Frankfurt). Per inviare il codice di conferma della registrazione e il recupero della password usiamo Resend, che riceve il tuo indirizzo email. Per l'eventuale abbonamento premium usiamo RevenueCat, che riceve l'identificativo del tuo account per gestire la sottoscrizione. Per il monitoraggio degli errori usiamo Sentry, che può ricevere stack trace e informazioni di stato (mai dati finanziari). Questi fornitori sono società con sede negli USA: i dati restano ospitati in Europa e gli eventuali trasferimenti sono coperti da Clausole Contrattuali Standard. Nessun dato viene venduto o condiviso con terzi per scopi commerciali.</p>
 
       <h2>Sicurezza dei dati</h2>
       <p>I dati locali sono protetti dalle funzionalità di sicurezza del dispositivo. I dati cloud sono cifrati in transito (TLS) e a riposo. Eliminando l'account dalle impostazioni, tutti i dati cloud vengono rimossi definitivamente.</p>
@@ -126,7 +126,7 @@
 
     <!-- ENGLISH -->
     <section data-lang="en">
-      <p class="updated">Last updated: May 11, 2026</p>
+      <p class="updated">Last updated: August 11, 2026</p>
 
       <h2>Introduction</h2>
       <p>Palanche - Money App is an app for managing and visualizing personal finances. It works fully offline or, optionally, with cloud sync to access your data across devices. Some advanced features are available through an optional subscription.</p>
@@ -135,10 +135,10 @@
       <p>Data is saved locally on your device. With sync enabled, it is stored on servers in Europe on the basis of the performance of the requested service (Art. 6.1.b GDPR) and retained for the duration of the active subscription or until account deletion.</p>
 
       <h2>Where your data lives</h2>
-      <p>All data is saved in your device's local storage. If you enable cloud sync, a copy is synchronized to a PostgreSQL database (Neon) hosted in Europe (Frankfurt, Germany), under EU Regulation 2016/679 (GDPR).</p>
+      <p>All data is saved in your device's local storage. If you enable cloud sync, a copy is synchronized to a PostgreSQL database (Supabase) hosted in Europe (Frankfurt, Germany), under EU Regulation 2016/679 (GDPR).</p>
 
       <h2>Third-party services</h2>
-      <p>When sync is active, the app uses: an external login service (Clerk, based in the US, under Standard Contractual Clauses) and a cloud database in Europe (Neon, Frankfurt). For optional premium subscriptions we use RevenueCat, which receives your account identifier to manage the subscription. For error monitoring we use Sentry, which may receive stack traces and state information (never financial data). No data is sold or shared with third parties for commercial purposes.</p>
+      <p>When sync is active, the app uses Supabase for both login and the cloud database, hosted in Europe (Frankfurt, Germany), and Vercel for the sync API (Frankfurt region). To send the sign-up confirmation code and password recovery emails we use Resend, which receives your email address. For optional premium subscriptions we use RevenueCat, which receives your account identifier to manage the subscription. For error monitoring we use Sentry, which may receive stack traces and state information (never financial data). These providers are US-based companies: the data stays hosted in Europe and any transfers are covered by Standard Contractual Clauses. No data is sold or shared with third parties for commercial purposes.</p>
 
       <h2>Data security</h2>
       <p>Local data is protected by your device's built-in security features. Cloud data is encrypted in transit (TLS) and at rest. Deleting your account from settings permanently removes all cloud data.</p>
