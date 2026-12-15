@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>Termini di servizio — Palanche · Money App</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --fg: #e8eaed;
+        --muted: #9aa0a6;
+        --accent: #6ea8fe;
+        --border: #2a2e35;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 17px;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    h1 { font-size: 28px; margin: 0; letter-spacing: -0.02em; }
+    h2 {
+      font-size: 19px;
+      margin: 32px 0 8px;
+      letter-spacing: -0.01em;
+    }
+    .updated { color: var(--muted); font-size: 14px; margin: 4px 0 0; }
+    p { margin: 0 0 8px; }
+    a { color: var(--accent); }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      font-size: 14px;
+    }
+    .lang-switch button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      cursor: pointer;
+      font: inherit;
+    }
+    .lang-switch button[aria-pressed="true"] {
+      background: var(--accent);
+      color: #fff;
+    }
+    section[data-lang] { display: none; }
+    section[data-lang].active { display: block; }
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Termini di servizio</h1>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-set="it" aria-pressed="true">Italiano</button>
+        <button type="button" data-set="en" aria-pressed="false">English</button>
+      </div>
+    </header>
+
+    <!-- ITALIANO -->
+    <section data-lang="it" class="active">
+      <p class="updated">Ultimo aggiornamento: 11 maggio 2026</p>
+
+      <h2>Accettazione dei termini</h2>
+      <p>Utilizzando Palanche - Money App ("l'app") accetti i presenti termini e condizioni. Se non li condividi, ti invitiamo a non utilizzare l'app.</p>
+
+      <h2>Descrizione del servizio</h2>
+      <p>Palanche - Money App è un'app per la gestione e la visualizzazione delle finanze personali. L'uso dell'app non richiede la creazione di un account: tutte le funzionalità di base sono disponibili offline. La creazione di un account è necessaria per attivare l'abbonamento premium, che include la sincronizzazione cloud tra più dispositivi e altre funzionalità avanzate.</p>
+
+      <h2>Abbonamento</h2>
+      <p>Alcune funzionalità sono disponibili tramite abbonamento a pagamento, gestito interamente dallo store della tua piattaforma (App Store o Google Play). Per gestire o annullare l'abbonamento, accedi alle impostazioni del tuo account store.</p>
+
+      <h2>Disclaimer finanziario</h2>
+      <p>L'app non fornisce consulenza finanziaria, fiscale o di investimento. I dati e i grafici mostrati hanno esclusivamente scopo informativo e si basano sulle informazioni inserite dall'utente. Per decisioni finanziarie rivolgiti a un professionista qualificato.</p>
+
+      <h2>Responsabilità dell&#x27;utente</h2>
+      <p>L'utente è l'unico responsabile dei dati inseriti e dell'uso che ne fa per decisioni personali. L'app non verifica né corregge automaticamente le informazioni registrate.</p>
+
+      <h2>Limitazione di responsabilità</h2>
+      <p>L'app è fornita "così com'è", senza garanzie di alcun tipo. Non siamo responsabili per eventuali perdite di dati, interruzioni del servizio o danni derivanti dall'utilizzo dell'app, nei limiti consentiti dalla legge applicabile.</p>
+
+      <h2>Proprietà intellettuale</h2>
+      <p>Tutti i diritti sull'app, inclusi design, codice e contenuti, sono riservati e protetti dal diritto d'autore italiano (Legge 22 aprile 1941 n. 633) e dalla normativa UE applicabile (Direttiva 2009/24/CE sulla tutela giuridica dei programmi per elaboratore). Non è consentito copiare, modificare o distribuire l'app o parti di essa senza autorizzazione.</p>
+
+      <h2>Modifiche ai termini</h2>
+      <p>Ci riserviamo il diritto di aggiornare questi termini. Le modifiche saranno comunicate tramite aggiornamento dell'app. L'uso continuato dell'app dopo un aggiornamento costituisce accettazione dei nuovi termini.</p>
+
+      <h2>Legge applicabile</h2>
+      <p>I presenti termini sono regolati dalla legge italiana, fatte salve le disposizioni inderogabili a tutela del consumatore previste dalla normativa del Paese di residenza dell'utente. Per le controversie con consumatori è competente in via inderogabile il foro del luogo di residenza o di domicilio dell'utente, ai sensi dell'art. 66-bis del Codice del Consumo (D.Lgs. 206/2005) e del Regolamento UE 1215/2012.</p>
+
+      <h2>Contatti</h2>
+      <p>Per domande sui termini d'uso puoi contattarci all'indirizzo email indicato nella pagina dell'app sullo store.</p>
+    </section>
+
+    <!-- ENGLISH -->
+    <section data-lang="en">
+      <p class="updated">Last updated: May 11, 2026</p>
+
+      <h2>Acceptance of terms</h2>
+      <p>By using Palanche - Money App ("the app") you accept these terms and conditions. If you don't agree with them, please do not use the app.</p>
+
+      <h2>Service description</h2>
+      <p>Palanche - Money App is an app for managing and visualizing personal finances. Using the app does not require creating an account: all core features are available offline. Creating an account is required to activate the premium subscription, which includes cloud sync across multiple devices and other advanced features.</p>
+
+      <h2>Subscription</h2>
+      <p>Some features are available through a paid subscription, managed entirely by your platform's store (App Store or Google Play). To manage or cancel your subscription, go to your store account settings.</p>
+
+      <h2>Financial disclaimer</h2>
+      <p>The app does not provide financial, tax or investment advice. The data and charts shown are for informational purposes only and are based on the information you enter. For financial decisions, consult a qualified professional.</p>
+
+      <h2>User responsibility</h2>
+      <p>You are solely responsible for the data you enter and the use you make of it for personal decisions. The app does not automatically verify or correct the recorded information.</p>
+
+      <h2>Limitation of liability</h2>
+      <p>The app is provided "as is", without warranties of any kind. We are not responsible for any data loss, service interruptions or damages arising from the use of the app, within the limits allowed by applicable law.</p>
+
+      <h2>Intellectual property</h2>
+      <p>All rights to the app, including design, code and content, are reserved and protected by Italian copyright law (Law 633/1941 of 22 April 1941) and applicable EU regulations (Directive 2009/24/EC on the legal protection of computer programs). You may not copy, modify or distribute the app or any part of it without authorization.</p>
+
+      <h2>Changes to the terms</h2>
+      <p>We reserve the right to update these terms. Changes will be communicated through app updates. Continued use of the app after an update constitutes acceptance of the new terms.</p>
+
+      <h2>Applicable law</h2>
+      <p>These terms are governed by Italian law, without prejudice to mandatory consumer protection provisions of the user's country of residence. For consumer disputes, the courts of the user's place of residence or domicile have exclusive jurisdiction, pursuant to Art. 66-bis of the Italian Consumer Code (Legislative Decree 206/2005) and EU Regulation 1215/2012.</p>
+
+      <h2>Contact</h2>
+      <p>For questions about the terms of use, you can contact us at the email address shown on the app's store page.</p>
+    </section>
+
+    <footer>
+      Palanche · Money App
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.lang-switch button');
+      var sections = document.querySelectorAll('section[data-lang]');
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        document.querySelector('h1').textContent = lang === 'en' ? 'Terms of Service' : 'Termini di servizio';
+        sections.forEach(function (s) {
+          s.classList.toggle('active', s.getAttribute('data-lang') === lang);
+        });
+        buttons.forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === lang));
+        });
+      }
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-set')); });
+      });
+      // Default to the browser language if it's English, otherwise Italian.
+      if ((navigator.language || '').toLowerCase().indexOf('en') === 0) setLang('en');
+    })();
+  </script>
+</body>
+</html>
